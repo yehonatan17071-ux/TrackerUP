@@ -1,0 +1,204 @@
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\DB_M.mdf
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\DB_M_log.ldf
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\ViewModel.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\ViewModel.pdb
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.Up2Date
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\obj\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\obj\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\DB_M.mdf
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\DB_M_log.ldf
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\ViewModel.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\ViewModel.pdb
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\ViewModel.dll.config
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.Up2Date
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\obj\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\obj\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\DB_M.mdf
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\DB_M_log.ldf
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\Newtonsoft.Json.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Buffers.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.IO.Pipelines.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Memory.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Text.Json.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\ViewModel.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\ViewModel.pdb
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\ViewModel.dll.config
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\Newtonsoft.Json.xml
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Buffers.xml
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.IO.Pipelines.xml
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Memory.xml
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Text.Json.xml
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.Up2Date
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\obj\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WcfService\obj\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\Newtonsoft.Json.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Buffers.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.IO.Pipelines.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Memory.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Text.Json.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\ViewModel.dll.config
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\Newtonsoft.Json.xml
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Buffers.xml
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.IO.Pipelines.xml
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Memory.xml
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Text.Json.xml
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WcfService\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\Newtonsoft.Json.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Buffers.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.IO.Pipelines.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Memory.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Text.Json.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\Newtonsoft.Json.xml
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Buffers.xml
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.IO.Pipelines.xml
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Memory.xml
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Text.Json.xml
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WcfService\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\DB_M.mdf
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\DB_M_log.ldf
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\Newtonsoft.Json.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Buffers.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.IO.Pipelines.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Memory.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Text.Json.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\ViewModel.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\ViewModel.pdb
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\ViewModel.dll.config
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\Newtonsoft.Json.xml
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Buffers.xml
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.IO.Pipelines.xml
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Memory.xml
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Text.Json.xml
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.Up2Date
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\obj\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WcfService\obj\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\DB_M.mdf
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\DB_M_log.ldf
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\Newtonsoft.Json.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Buffers.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.IO.Pipelines.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Memory.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Text.Json.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\ViewModel.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\ViewModel.pdb
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\ViewModel.dll.config
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\Newtonsoft.Json.xml
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Buffers.xml
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.IO.Pipelines.xml
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Memory.xml
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Text.Json.xml
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.Up2Date
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\obj\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WcfService\obj\Debug\WcfService.pdb
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\DB_M.mdf
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\DB_M_log.ldf
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\WcfService.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\WcfService.pdb
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\Model.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\Newtonsoft.Json.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Buffers.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.IO.Pipelines.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Memory.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Text.Json.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\ViewModel.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\Model.pdb
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\ViewModel.pdb
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\ViewModel.dll.config
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\Newtonsoft.Json.xml
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Buffers.xml
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.IO.Pipelines.xml
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Memory.xml
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Text.Json.xml
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.AssemblyReference.cache
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.CoreCompileInputs.cache
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\obj\Debug\WcfService.csproj.Up2Date
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\obj\Debug\WcfService.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WcfService\obj\Debug\WcfService.pdb

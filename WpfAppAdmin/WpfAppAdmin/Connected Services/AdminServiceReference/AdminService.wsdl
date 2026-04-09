@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="http://tempuri.org/" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" name="AdminService" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/WcfService/AdminService/?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/WcfService/AdminService/?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/WcfService/AdminService/?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Model" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IAdminService_GetUsers_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetUsers" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_GetUsers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetUsersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_Login_InputMessage">
+    <wsdl:part name="parameters" element="tns:Login" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_Login_OutputMessage">
+    <wsdl:part name="parameters" element="tns:LoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_AddUser_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddUser" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_AddUser_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_UpdateUser_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateUser" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_UpdateUser_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_DeleteUser_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteUser" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_DeleteUser_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_GetHabits_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetHabits" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_GetHabits_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetHabitsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_AddHabits_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddHabits" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_AddHabits_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddHabitsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_UpdateHabits_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateHabits" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_UpdateHabits_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateHabitsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_DeleteHabits_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteHabits" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_DeleteHabits_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteHabitsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_GetTypes_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTypes" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_GetTypes_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTypesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_AddType_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddType" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_AddType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_UpdateType_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateType" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_UpdateType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_DeleteType_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteType" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_DeleteType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_GetHabitLog_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetHabitLog" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_GetHabitLog_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetHabitLogResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_AddHabitLog_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddHabitLog" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_AddHabitLog_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddHabitLogResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_UpdateHabitLog_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateHabitLog" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_UpdateHabitLog_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateHabitLogResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_DeleteHabitLog_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteHabitLog" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_DeleteHabitLog_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteHabitLogResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_GetStreaks_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetStreaks" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_GetStreaks_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStreaksResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_AddStreaks_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddStreaks" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_AddStreaks_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddStreaksResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_UpdateStreaks_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateStreaks" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_UpdateStreaks_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateStreaksResponse" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_DeleteStreaks_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteStreaks" />
+  </wsdl:message>
+  <wsdl:message name="IAdminService_DeleteStreaks_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteStreaksResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IAdminService">
+    <wsdl:operation name="GetUsers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/GetUsers" message="tns:IAdminService_GetUsers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/GetUsersResponse" message="tns:IAdminService_GetUsers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Login">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/Login" message="tns:IAdminService_Login_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/LoginResponse" message="tns:IAdminService_Login_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddUser">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/AddUser" message="tns:IAdminService_AddUser_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/AddUserResponse" message="tns:IAdminService_AddUser_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateUser">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/UpdateUser" message="tns:IAdminService_UpdateUser_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/UpdateUserResponse" message="tns:IAdminService_UpdateUser_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteUser">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/DeleteUser" message="tns:IAdminService_DeleteUser_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/DeleteUserResponse" message="tns:IAdminService_DeleteUser_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHabits">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/GetHabits" message="tns:IAdminService_GetHabits_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/GetHabitsResponse" message="tns:IAdminService_GetHabits_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddHabits">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/AddHabits" message="tns:IAdminService_AddHabits_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/AddHabitsResponse" message="tns:IAdminService_AddHabits_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateHabits">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/UpdateHabits" message="tns:IAdminService_UpdateHabits_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/UpdateHabitsResponse" message="tns:IAdminService_UpdateHabits_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteHabits">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/DeleteHabits" message="tns:IAdminService_DeleteHabits_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/DeleteHabitsResponse" message="tns:IAdminService_DeleteHabits_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTypes">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/GetTypes" message="tns:IAdminService_GetTypes_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/GetTypesResponse" message="tns:IAdminService_GetTypes_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/AddType" message="tns:IAdminService_AddType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/AddTypeResponse" message="tns:IAdminService_AddType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/UpdateType" message="tns:IAdminService_UpdateType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/UpdateTypeResponse" message="tns:IAdminService_UpdateType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/DeleteType" message="tns:IAdminService_DeleteType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/DeleteTypeResponse" message="tns:IAdminService_DeleteType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHabitLog">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/GetHabitLog" message="tns:IAdminService_GetHabitLog_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/GetHabitLogResponse" message="tns:IAdminService_GetHabitLog_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddHabitLog">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/AddHabitLog" message="tns:IAdminService_AddHabitLog_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/AddHabitLogResponse" message="tns:IAdminService_AddHabitLog_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateHabitLog">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/UpdateHabitLog" message="tns:IAdminService_UpdateHabitLog_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/UpdateHabitLogResponse" message="tns:IAdminService_UpdateHabitLog_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteHabitLog">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/DeleteHabitLog" message="tns:IAdminService_DeleteHabitLog_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/DeleteHabitLogResponse" message="tns:IAdminService_DeleteHabitLog_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStreaks">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/GetStreaks" message="tns:IAdminService_GetStreaks_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/GetStreaksResponse" message="tns:IAdminService_GetStreaks_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddStreaks">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/AddStreaks" message="tns:IAdminService_AddStreaks_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/AddStreaksResponse" message="tns:IAdminService_AddStreaks_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateStreaks">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/UpdateStreaks" message="tns:IAdminService_UpdateStreaks_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/UpdateStreaksResponse" message="tns:IAdminService_UpdateStreaks_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteStreaks">
+      <wsdl:input wsaw:Action="http://tempuri.org/IAdminService/DeleteStreaks" message="tns:IAdminService_DeleteStreaks_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IAdminService/DeleteStreaksResponse" message="tns:IAdminService_DeleteStreaks_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IAdminService" type="tns:IAdminService">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetUsers">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/GetUsers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Login">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/Login" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddUser">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/AddUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateUser">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/UpdateUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteUser">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/DeleteUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHabits">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/GetHabits" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddHabits">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/AddHabits" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateHabits">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/UpdateHabits" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteHabits">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/DeleteHabits" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTypes">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/GetTypes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddType">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/AddType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateType">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/UpdateType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteType">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/DeleteType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHabitLog">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/GetHabitLog" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddHabitLog">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/AddHabitLog" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateHabitLog">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/UpdateHabitLog" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteHabitLog">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/DeleteHabitLog" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStreaks">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/GetStreaks" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddStreaks">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/AddStreaks" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateStreaks">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/UpdateStreaks" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteStreaks">
+      <soap:operation soapAction="http://tempuri.org/IAdminService/DeleteStreaks" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="AdminService">
+    <wsdl:port name="BasicHttpBinding_IAdminService" binding="tns:BasicHttpBinding_IAdminService">
+      <soap:address location="http://localhost:8733/Design_Time_Addresses/WcfService/AdminService/" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

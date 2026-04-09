@@ -1,0 +1,151 @@
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.AssemblyReference.cache
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\obj\Debug\MainWindow.baml
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\obj\Debug\MainWindow.g.cs
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\obj\Debug\App.g.cs
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.cache
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.g.resources
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.Properties.Resources.resources
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.GenerateResource.cache
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.CoreCompileInputs.cache
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe.config
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\bin\Debug\WpfAppAdmin.pdb
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.exe
+C:\Users\GOLD\Documents\Windows Projects\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\UserWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\App.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.cache
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.lref
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe.config
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\bin\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\MainWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\MainWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\UserWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.g.resources
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.Properties.Resources.resources
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.GenerateResource.cache
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\AdminWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin\WpfAppAdmin\obj\Debug\AdminWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe.config
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\bin\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\MainWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\UserWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\AdminWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\MainWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\UserWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\App.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.cache
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.lref
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\AdminWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.g.resources
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.Properties.Resources.resources
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.GenerateResource.cache
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\MainWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\UserWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\AdminWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\MainWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\UserWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\App.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.cache
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.lref
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe.config
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\bin\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\AdminWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.g.resources
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.Properties.Resources.resources
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.GenerateResource.cache
+C:\Users\gold\Downloads\WpfAppAdmin (2) (2)\WpfAppAdmin (1)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe.config
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\bin\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\MainWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\UserWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\AdminWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\MainWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\UserWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\App.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.cache
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.lref
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\AdminWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\WpfAppAdmin.g.resources
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\WpfAppAdmin.Properties.Resources.resources
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.GenerateResource.cache
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin (3)\WpfAppAdmin\obj\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe.config
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\bin\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\MainWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\UserWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\AdminWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\MainWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\UserWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\App.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.cache
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.lref
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\AdminWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\WpfAppAdmin.g.resources
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\WpfAppAdmin.Properties.Resources.resources
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.GenerateResource.cache
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin (4)\WpfAppAdmin\obj\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe.config
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\bin\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\MainWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\UserWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\AdminWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\MainWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\MenuWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\UserWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\App.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.cache
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.lref
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\AdminWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\MenuWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\WpfAppAdmin.g.resources
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\WpfAppAdmin.Properties.Resources.resources
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.GenerateResource.cache
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin (5)\WpfAppAdmin\obj\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe.config
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\bin\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\bin\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\MenuWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\UserWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\AdminWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\MenuWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\UserWindow.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\App.g.cs
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.cache
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\WpfAppAdmin_MarkupCompile.lref
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\AdminWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\WpfAppAdmin.g.resources
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\WpfAppAdmin.Properties.Resources.resources
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.GenerateResource.cache
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\WpfAppAdmin.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\WpfAppAdmin.exe
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\WpfAppAdmin.pdb
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\LoginWindow.baml
+C:\Users\gold\Downloads\WpfAppAdmin (7)\WpfAppAdmin\obj\Debug\LoginWindow.g.cs

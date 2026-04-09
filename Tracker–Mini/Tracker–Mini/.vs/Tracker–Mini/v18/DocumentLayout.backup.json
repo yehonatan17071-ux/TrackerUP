@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3759DCA2-306B-4D04-8A7D-3324938E3D4D}|Model\\Model.csproj|C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\model\\habits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3759DCA2-306B-4D04-8A7D-3324938E3D4D}|Model\\Model.csproj|solutionrelative:model\\habits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13815C-DA55-47C8-B0E5-53E11E74D1AF}|WcfService\\WcfService.csproj|c:\\users\\gold\\downloads\\tracker\u2013mini (4)\\tracker\u2013mini\\wcfservice\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13815C-DA55-47C8-B0E5-53E11E74D1AF}|WcfService\\WcfService.csproj|solutionrelative:wcfservice\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23805B7-AD57-457A-80C5-70C730380538}|ViewModel\\ViewModel.csproj|c:\\users\\gold\\downloads\\tracker\u2013mini (4)\\tracker\u2013mini\\viewmodel\\usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23805B7-AD57-457A-80C5-70C730380538}|ViewModel\\ViewModel.csproj|solutionrelative:viewmodel\\usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13815C-DA55-47C8-B0E5-53E11E74D1AF}|WcfService\\WcfService.csproj|c:\\users\\gold\\downloads\\tracker\u2013mini (4)\\tracker\u2013mini\\wcfservice\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13815C-DA55-47C8-B0E5-53E11E74D1AF}|WcfService\\WcfService.csproj|solutionrelative:wcfservice\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserManager.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\ViewModel\\UserManager.cs",
+              "RelativeDocumentMoniker": "ViewModel\\UserManager.cs",
+              "ToolTip": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\ViewModel\\UserManager.cs",
+              "RelativeToolTip": "ViewModel\\UserManager.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwC0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T12:56:15.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\WcfService\\UserService.cs",
+              "RelativeDocumentMoniker": "WcfService\\UserService.cs",
+              "ToolTip": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\WcfService\\UserService.cs",
+              "RelativeToolTip": "WcfService\\UserService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwBcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T12:55:47.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\WcfService\\IUserService.cs",
+              "RelativeDocumentMoniker": "WcfService\\IUserService.cs",
+              "ToolTip": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\WcfService\\IUserService.cs",
+              "RelativeToolTip": "WcfService\\IUserService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T12:49:27.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Habits.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\Model\\Habits.cs",
+              "RelativeDocumentMoniker": "Model\\Habits.cs",
+              "ToolTip": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\Model\\Habits.cs",
+              "RelativeToolTip": "Model\\Habits.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T10:02:24.922Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

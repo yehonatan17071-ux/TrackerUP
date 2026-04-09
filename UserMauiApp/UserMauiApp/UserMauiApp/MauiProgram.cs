@@ -1,0 +1,30 @@
+﻿using CommunityToolkit.Maui;
+using Microsoft.Extensions.Logging;
+using UserServiceReference;
+
+namespace UserMauiApp
+{
+    public static class MauiProgram
+    {
+        public static MauiApp CreateMauiApp()
+        {
+            var builder = MauiApp.CreateBuilder();
+            builder
+                .UseMauiApp<App>()
+            // Initialize the .NET MAUI Community Toolkit 
+            .UseMauiCommunityToolkit()
+
+                .ConfigureFonts(fonts =>
+                {
+                    fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
+                    fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
+                });
+
+#if DEBUG
+            builder.Logging.AddDebug();
+#endif
+
+            return builder.Build();
+        }
+    }
+}

@@ -1,0 +1,154 @@
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\DB_M.mdf
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\DB_M_log.ldf
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\WpfHost.exe.config
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\WpfHost.exe
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\WpfHost.pdb
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\ViewModel.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\ViewModel.pdb
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\obj\Debug\MainWindow.g.cs
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\obj\Debug\App.g.cs
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\obj\Debug\WpfHost_MarkupCompile.cache
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\obj\Debug\WpfHost_MarkupCompile.lref
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\obj\Debug\MainWindow.baml
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.g.resources
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.Properties.Resources.resources
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.GenerateResource.cache
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.Up2Date
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.exe
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.pdb
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\bin\Debug\DB_M.mdf
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\bin\Debug\DB_M_log.ldf
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\bin\Debug\WpfHost.exe.config
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\bin\Debug\WpfHost.exe
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\bin\Debug\WpfHost.pdb
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\bin\Debug\ViewModel.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\bin\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\bin\Debug\ViewModel.pdb
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\bin\Debug\ViewModel.dll.config
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\bin\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\obj\Debug\MainWindow.g.cs
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\obj\Debug\App.g.cs
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\obj\Debug\WpfHost_MarkupCompile.cache
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\obj\Debug\WpfHost_MarkupCompile.lref
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\obj\Debug\MainWindow.baml
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.g.resources
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.Properties.Resources.resources
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.GenerateResource.cache
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.Up2Date
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.exe
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.pdb
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\DB_M.mdf
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\DB_M_log.ldf
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\WpfHost.exe.config
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\WpfHost.exe
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\WpfHost.pdb
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\ViewModel.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\Newtonsoft.Json.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\ViewModel.pdb
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\ViewModel.dll.config
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\bin\Debug\Newtonsoft.Json.xml
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\obj\Debug\MainWindow.g.cs
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\obj\Debug\App.g.cs
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\obj\Debug\WpfHost_MarkupCompile.cache
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\obj\Debug\WpfHost_MarkupCompile.lref
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\obj\Debug\MainWindow.baml
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\obj\Debug\WpfHost.g.resources
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\obj\Debug\WpfHost.Properties.Resources.resources
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.GenerateResource.cache
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.Up2Date
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\obj\Debug\WpfHost.exe
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\WpfHost\obj\Debug\WpfHost.pdb
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\Newtonsoft.Json.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\ViewModel.dll.config
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\WpfHost\bin\Debug\Newtonsoft.Json.xml
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\bin\Debug\DB_M.mdf
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\bin\Debug\DB_M_log.ldf
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\bin\Debug\WpfHost.exe.config
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\bin\Debug\WpfHost.exe
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\bin\Debug\WpfHost.pdb
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\bin\Debug\ViewModel.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\bin\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\bin\Debug\ViewModel.pdb
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\bin\Debug\ViewModel.dll.config
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\bin\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\obj\Debug\MainWindow.g.cs
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\obj\Debug\App.g.cs
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\obj\Debug\WpfHost_MarkupCompile.cache
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\obj\Debug\WpfHost_MarkupCompile.lref
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\obj\Debug\MainWindow.baml
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.g.resources
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.Properties.Resources.resources
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.GenerateResource.cache
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.Up2Date
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.exe
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.pdb
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\bin\Debug\DB_M.mdf
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\bin\Debug\DB_M_log.ldf
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\bin\Debug\WpfHost.exe.config
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\bin\Debug\WpfHost.exe
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\bin\Debug\WpfHost.pdb
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\bin\Debug\ViewModel.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\bin\Debug\WcfService.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\bin\Debug\ViewModel.pdb
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\bin\Debug\ViewModel.dll.config
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\bin\Debug\WcfService.pdb
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\obj\Debug\MainWindow.g.cs
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\obj\Debug\App.g.cs
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\obj\Debug\WpfHost_MarkupCompile.cache
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\obj\Debug\WpfHost_MarkupCompile.lref
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\obj\Debug\MainWindow.baml
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.g.resources
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.Properties.Resources.resources
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.GenerateResource.cache
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.Up2Date
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.exe
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\WpfHost\obj\Debug\WpfHost.pdb
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\bin\Debug\DB_M.mdf
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\bin\Debug\DB_M_log.ldf
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\bin\Debug\WpfHost.exe.config
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\bin\Debug\WpfHost.exe
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\bin\Debug\WpfHost.pdb
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\bin\Debug\Model.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\bin\Debug\ViewModel.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\bin\Debug\WcfService.dll
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\bin\Debug\Model.pdb
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\bin\Debug\ViewModel.pdb
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\bin\Debug\ViewModel.dll.config
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\bin\Debug\WcfService.pdb
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.AssemblyReference.cache
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\obj\Debug\MainWindow.g.cs
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\obj\Debug\App.g.cs
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\obj\Debug\WpfHost_MarkupCompile.cache
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\obj\Debug\WpfHost_MarkupCompile.lref
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\obj\Debug\MainWindow.baml
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\obj\Debug\WpfHost.g.resources
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\obj\Debug\WpfHost.Properties.Resources.resources
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.GenerateResource.cache
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.CoreCompileInputs.cache
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\obj\Debug\WpfHost.csproj.Up2Date
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\obj\Debug\WpfHost.exe
+C:\Users\gold\Documents\yoni_pro\Tracker–Mini\WpfHost\obj\Debug\WpfHost.pdb

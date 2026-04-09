@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="UserMauiApp.Views.GuestPage"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="#F5F5F5">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20"
+                             Spacing="35"
+                             VerticalOptions="Start"
+                             HorizontalOptions="Center">
+
+            <!-- LOGO -->
+            <Border BackgroundColor="White"
+                    Padding="25"
+                    StrokeShape="RoundRectangle 40">
+
+                <Border.Shadow>
+                    <Shadow Brush="#000000"
+                            Offset="0,8"
+                            Radius="20"
+                            Opacity="0.15"/>
+                </Border.Shadow>
+
+                <Image Source="logo.png"
+                       HeightRequest="160"
+                       WidthRequest="160"
+                       Aspect="AspectFit"/>
+            </Border>
+
+            <!-- TITLE -->
+            <Label Text="Welcome"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="#2D2D2D"
+                   HorizontalTextAlignment="Center"/>
+
+            <!-- SUBTITLE -->
+            <Label Text="Sign in or create an account to continue"
+                   FontSize="15"
+                   TextColor="#777"
+                   HorizontalTextAlignment="Center"/>
+
+            <!-- HABITS COLLECTIONVIEW -->
+            <CollectionView x:Name="HabitsCollection"
+                            ItemsLayout="HorizontalGrid, 3"
+                            Margin="0,20,0,0"
+                            HeightRequest="400"
+                            SelectionMode="None">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Border Padding="10" Margin="5" BackgroundColor="White">
+                            
+
+                            <Grid>
+                                <Label Text="{Binding Title}" 
+                                       FontSize="16" 
+                                       FontAttributes="Bold"
+                                       HorizontalTextAlignment="Center"/>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+

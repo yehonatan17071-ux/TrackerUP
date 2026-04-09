@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell x:Class="UserMauiApp.AppShell"
+       xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:local="clr-namespace:UserMauiApp"
+       xmlns:views="clr-namespace:UserMauiApp.Views"
+       Shell.FlyoutBehavior="Disabled"
+       Title="UserMauiApp">
+
+    <TabBar x:Name="GuestTabBar"
+            IsVisible="True"
+            FlyoutDisplayOptions="AsMultipleItems">
+        <ShellContent Route="guest"
+                  Title="Hi!"
+                  ContentTemplate="{DataTemplate views:GuestPage}" />
+        <ShellContent Route="login"
+                      Title="Login"
+                      ContentTemplate="{DataTemplate views:LogInPage}" />
+
+        <ShellContent Route="signup" 
+                      Title="SignUp"
+                      ContentTemplate="{DataTemplate views:SignUpPage}" />
+    </TabBar>
+
+    <TabBar x:Name="UserTabBar"
+            IsVisible="False">
+        <ShellContent Route="home"
+                          Title="Home"
+                          ContentTemplate="{DataTemplate views:UserHomePage}" />
+        <ShellContent Route="habits"
+                  Title="Habits"
+                  ContentTemplate="{DataTemplate views:UserHabitsPage}" />
+    </TabBar>
+
+</Shell>

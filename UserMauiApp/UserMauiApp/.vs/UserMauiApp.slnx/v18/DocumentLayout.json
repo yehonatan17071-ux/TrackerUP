@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gold\\Downloads\\UserMauiApp (2) (1)\\UserMauiApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDF4E5-3090-9D9E-BB27-83CA26B9131C}|UserMauiApp\\UserMauiApp.csproj|c:\\users\\gold\\downloads\\usermauiapp (2) (1)\\usermauiapp\\usermauiapp\\views\\guestpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2CDDF4E5-3090-9D9E-BB27-83CA26B9131C}|UserMauiApp\\UserMauiApp.csproj|solutionrelative:usermauiapp\\views\\guestpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CDDF4E5-3090-9D9E-BB27-83CA26B9131C}|UserMauiApp\\UserMauiApp.csproj|c:\\users\\gold\\downloads\\usermauiapp (2) (1)\\usermauiapp\\usermauiapp\\views\\guestpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{2CDDF4E5-3090-9D9E-BB27-83CA26B9131C}|UserMauiApp\\UserMauiApp.csproj|solutionrelative:usermauiapp\\views\\guestpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GuestPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Downloads\\UserMauiApp (2) (1)\\UserMauiApp\\UserMauiApp\\Views\\GuestPage.xaml.cs",
+              "RelativeDocumentMoniker": "UserMauiApp\\Views\\GuestPage.xaml.cs",
+              "ToolTip": "C:\\Users\\gold\\Downloads\\UserMauiApp (2) (1)\\UserMauiApp\\UserMauiApp\\Views\\GuestPage.xaml.cs",
+              "RelativeToolTip": "UserMauiApp\\Views\\GuestPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T13:01:16.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GuestPage.xaml",
+              "DocumentMoniker": "C:\\Users\\gold\\Downloads\\UserMauiApp (2) (1)\\UserMauiApp\\UserMauiApp\\Views\\GuestPage.xaml",
+              "RelativeDocumentMoniker": "UserMauiApp\\Views\\GuestPage.xaml",
+              "ToolTip": "C:\\Users\\gold\\Downloads\\UserMauiApp (2) (1)\\UserMauiApp\\UserMauiApp\\Views\\GuestPage.xaml",
+              "RelativeToolTip": "UserMauiApp\\Views\\GuestPage.xaml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAUwEIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-18T12:44:39.194Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

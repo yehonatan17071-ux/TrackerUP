@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9CF6405-361C-4FF6-9AE0-F2DDE5355859}|WpfHost\\WpfHost.csproj|c:\\users\\gold\\downloads\\tracker\u2013mini (4)\\tracker\u2013mini\\wpfhost\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9CF6405-361C-4FF6-9AE0-F2DDE5355859}|WpfHost\\WpfHost.csproj|solutionrelative:wpfhost\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9CF6405-361C-4FF6-9AE0-F2DDE5355859}|WpfHost\\WpfHost.csproj|c:\\users\\gold\\downloads\\tracker\u2013mini (4)\\tracker\u2013mini\\wpfhost\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D9CF6405-361C-4FF6-9AE0-F2DDE5355859}|WpfHost\\WpfHost.csproj|solutionrelative:wpfhost\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13815C-DA55-47C8-B0E5-53E11E74D1AF}|WcfService\\WcfService.csproj|c:\\users\\gold\\downloads\\tracker\u2013mini (4)\\tracker\u2013mini\\wcfservice\\firebaseauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13815C-DA55-47C8-B0E5-53E11E74D1AF}|WcfService\\WcfService.csproj|solutionrelative:wcfservice\\firebaseauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23805B7-AD57-457A-80C5-70C730380538}|ViewModel\\ViewModel.csproj|c:\\users\\gold\\downloads\\tracker\u2013mini (4)\\tracker\u2013mini\\viewmodel\\basemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23805B7-AD57-457A-80C5-70C730380538}|ViewModel\\ViewModel.csproj|solutionrelative:viewmodel\\basemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE13815C-DA55-47C8-B0E5-53E11E74D1AF}|WcfService\\WcfService.csproj|C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\wcfservice\\getdatausingai1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE13815C-DA55-47C8-B0E5-53E11E74D1AF}|WcfService\\WcfService.csproj|solutionrelative:wcfservice\\getdatausingai1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23805B7-AD57-457A-80C5-70C730380538}|ViewModel\\ViewModel.csproj|c:\\users\\gold\\downloads\\tracker\u2013mini (4)\\tracker\u2013mini\\viewmodel\\habitmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23805B7-AD57-457A-80C5-70C730380538}|ViewModel\\ViewModel.csproj|solutionrelative:viewmodel\\habitmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\WpfHost\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfHost\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\WpfHost\\MainWindow.xaml",
+              "RelativeToolTip": "WpfHost\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T08:49:00.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FirebaseAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\WcfService\\FirebaseAuthService.cs",
+              "RelativeDocumentMoniker": "WcfService\\FirebaseAuthService.cs",
+              "ToolTip": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\WcfService\\FirebaseAuthService.cs",
+              "RelativeToolTip": "WcfService\\FirebaseAuthService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA5wCgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T08:43:03.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseManager.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\ViewModel\\BaseManager.cs",
+              "RelativeDocumentMoniker": "ViewModel\\BaseManager.cs",
+              "ToolTip": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\ViewModel\\BaseManager.cs",
+              "RelativeToolTip": "ViewModel\\BaseManager.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAAwKMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:58:42.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\WpfHost\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfHost\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\WpfHost\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfHost\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:44:15.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HabitManager.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\ViewModel\\HabitManager.cs",
+              "RelativeDocumentMoniker": "ViewModel\\HabitManager.cs",
+              "ToolTip": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\ViewModel\\HabitManager.cs",
+              "RelativeToolTip": "ViewModel\\HabitManager.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAUwIIAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:39:32.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetDataUsingAI1.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\WcfService\\GetDataUsingAI1.cs",
+              "RelativeDocumentMoniker": "WcfService\\GetDataUsingAI1.cs",
+              "ToolTip": "C:\\Users\\gold\\Downloads\\Tracker\u2013Mini (4)\\Tracker\u2013Mini\\WcfService\\GetDataUsingAI1.cs",
+              "RelativeToolTip": "WcfService\\GetDataUsingAI1.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAASwOgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:12:49.16Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

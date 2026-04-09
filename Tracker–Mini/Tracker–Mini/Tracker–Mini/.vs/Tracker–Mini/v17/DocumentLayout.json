@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gold\\Documents\\Windows Projects\\Tracker\u2013Mini\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3759DCA2-306B-4D04-8A7D-3324938E3D4D}|Model\\Model.csproj|c:\\users\\gold\\documents\\windows projects\\tracker\u2013mini\\model\\habittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3759DCA2-306B-4D04-8A7D-3324938E3D4D}|Model\\Model.csproj|solutionrelative:model\\habittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3759DCA2-306B-4D04-8A7D-3324938E3D4D}|Model\\Model.csproj|c:\\users\\gold\\documents\\windows projects\\tracker\u2013mini\\model\\habitlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3759DCA2-306B-4D04-8A7D-3324938E3D4D}|Model\\Model.csproj|solutionrelative:model\\habitlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3759DCA2-306B-4D04-8A7D-3324938E3D4D}|Model\\Model.csproj|c:\\users\\gold\\documents\\windows projects\\tracker\u2013mini\\model\\habits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3759DCA2-306B-4D04-8A7D-3324938E3D4D}|Model\\Model.csproj|solutionrelative:model\\habits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3759DCA2-306B-4D04-8A7D-3324938E3D4D}|Model\\Model.csproj|c:\\users\\gold\\documents\\windows projects\\tracker\u2013mini\\model\\streaks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3759DCA2-306B-4D04-8A7D-3324938E3D4D}|Model\\Model.csproj|solutionrelative:model\\streaks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3759DCA2-306B-4D04-8A7D-3324938E3D4D}|Model\\Model.csproj|c:\\users\\gold\\documents\\windows projects\\tracker\u2013mini\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3759DCA2-306B-4D04-8A7D-3324938E3D4D}|Model\\Model.csproj|solutionrelative:model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Habits.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Documents\\Windows Projects\\Tracker\u2013Mini\\Model\\Habits.cs",
+              "RelativeDocumentMoniker": "Model\\Habits.cs",
+              "ToolTip": "C:\\Users\\gold\\Documents\\Windows Projects\\Tracker\u2013Mini\\Model\\Habits.cs",
+              "RelativeToolTip": "Model\\Habits.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwBYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:25:50.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HabitLog.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Documents\\Windows Projects\\Tracker\u2013Mini\\Model\\HabitLog.cs",
+              "RelativeDocumentMoniker": "Model\\HabitLog.cs",
+              "ToolTip": "C:\\Users\\gold\\Documents\\Windows Projects\\Tracker\u2013Mini\\Model\\HabitLog.cs",
+              "RelativeToolTip": "Model\\HabitLog.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwCsAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:25:53.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HabitType.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Documents\\Windows Projects\\Tracker\u2013Mini\\Model\\HabitType.cs",
+              "RelativeDocumentMoniker": "Model\\HabitType.cs",
+              "ToolTip": "C:\\Users\\gold\\Documents\\Windows Projects\\Tracker\u2013Mini\\Model\\HabitType.cs",
+              "RelativeToolTip": "Model\\HabitType.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAApwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:25:45.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Streaks.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Documents\\Windows Projects\\Tracker\u2013Mini\\Model\\Streaks.cs",
+              "RelativeDocumentMoniker": "Model\\Streaks.cs",
+              "ToolTip": "C:\\Users\\gold\\Documents\\Windows Projects\\Tracker\u2013Mini\\Model\\Streaks.cs",
+              "RelativeToolTip": "Model\\Streaks.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwCYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:25:38.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\gold\\Documents\\Windows Projects\\Tracker\u2013Mini\\Model\\User.cs",
+              "RelativeDocumentMoniker": "Model\\User.cs",
+              "ToolTip": "C:\\Users\\gold\\Documents\\Windows Projects\\Tracker\u2013Mini\\Model\\User.cs",
+              "RelativeToolTip": "Model\\User.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:24:49.76Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\Model\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\Model\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\Model\obj\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (1)\Tracker–Mini\Model\obj\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\Model\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\Model\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\Model\obj\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (3)\Tracker–Mini\Model\obj\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\Model\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\Model\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\Model\obj\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini\Tracker–Mini\Model\obj\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\Model\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\Model\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\Model\obj\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (5)\Tracker–Mini\Model\obj\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\Model\bin\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\Model\bin\Debug\Model.pdb
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\Model\obj\Debug\Model.dll
+C:\Users\gold\Downloads\Tracker–Mini (6)\Tracker–Mini\Model\obj\Debug\Model.pdb

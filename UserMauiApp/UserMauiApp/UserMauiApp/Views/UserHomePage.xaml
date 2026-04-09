@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="UserMauiApp.Views.UserHomePage"
+    BackgroundColor="#F5F5F5"
+    Shell.NavBarIsVisible="False">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="28">
+
+            <!-- HEADER -->
+            <Grid ColumnDefinitions="Auto,*">
+                <Border BackgroundColor="#7C4DFF"
+                        WidthRequest="65"
+                        HeightRequest="65"
+                        StrokeShape="RoundRectangle 40">
+                    <Label Text="👋"
+                           FontSize="30"
+                           HorizontalOptions="Center"
+                           VerticalOptions="Center"/>
+                </Border>
+
+                <VerticalStackLayout Grid.Column="1" Margin="15,0,0,0" VerticalOptions="Center">
+                    <Label Text="Welcome Back"
+                           FontSize="24"
+                           FontAttributes="Bold"
+                           TextColor="#2D2D2D"/>
+                    <Label Text="Dashboard Overview"
+                           FontSize="14"
+                           TextColor="#888"/>
+                </VerticalStackLayout>
+            </Grid>
+
+            <!-- MAIN CARD -->
+            <Border BackgroundColor="White"
+                    StrokeShape="RoundRectangle 26"
+                    Padding="25">
+
+                <Border.Shadow>
+                    <Shadow Brush="#000000" Offset="0,8" Radius="20" Opacity="0.15"/>
+                </Border.Shadow>
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Label Text="Control Panel"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           TextColor="#7C4DFF"/>
+
+                    <Label Text="Manage your account, settings and personal data from here."
+                           FontSize="14"
+                           TextColor="#555"/>
+
+                    <Button Text="Edit Profile"
+                            Clicked="EditProfile_Clicked"
+                            BackgroundColor="#7C4DFF"
+                            TextColor="White"
+                            CornerRadius="20"
+                            HeightRequest="50"
+                            FontAttributes="Bold"/>
+
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- QUICK ACTIONS -->
+            <Label Text="Quick Actions"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   TextColor="#333"/>
+
+            <Grid ColumnDefinitions="*,*"
+                  RowDefinitions="Auto,Auto"
+                  ColumnSpacing="15"
+                  RowSpacing="15">
+
+                <!-- PROFILE -->
+                <Border Grid.Row="0" Grid.Column="0"
+                        BackgroundColor="White"
+                        StrokeShape="RoundRectangle 20"
+                        Padding="22">
+
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="Profile_Clicked"/>
+                    </Border.GestureRecognizers>
+
+                    <Border.Shadow>
+                        <Shadow Brush="#000000" Offset="0,6" Radius="15" Opacity="0.12"/>
+                    </Border.Shadow>
+
+                    <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+                        <Label Text="👤" FontSize="30"/>
+                        <Label Text="Profile" FontAttributes="Bold" TextColor="#333"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- SETTINGS -->
+                <Border Grid.Row="0" Grid.Column="1"
+                        BackgroundColor="White"
+                        StrokeShape="RoundRectangle 20"
+                        Padding="22">
+
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="Settings_Clicked"/>
+                    </Border.GestureRecognizers>
+
+                    <Border.Shadow>
+                        <Shadow Brush="#000000" Offset="0,6" Radius="15" Opacity="0.12"/>
+                    </Border.Shadow>
+
+                    <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+                        <Label Text="⚙️" FontSize="30"/>
+                        <Label Text="Settings" FontAttributes="Bold" TextColor="#333"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- STATS -->
+                <Border Grid.Row="1" Grid.Column="0"
+                        BackgroundColor="White"
+                        StrokeShape="RoundRectangle 20"
+                        Padding="22">
+
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="Stats_Clicked"/>
+                    </Border.GestureRecognizers>
+
+                    <Border.Shadow>
+                        <Shadow Brush="#000000" Offset="0,6" Radius="15" Opacity="0.12"/>
+                    </Border.Shadow>
+
+                    <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+                        <Label Text="📊" FontSize="30"/>
+                        <Label Text="Statistics" FontAttributes="Bold" TextColor="#333"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- LOGOUT -->
+                <Border Grid.Row="1" Grid.Column="1"
+                        BackgroundColor="White"
+                        StrokeShape="RoundRectangle 20"
+                        Padding="22">
+
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="Logout_Clicked"/>
+                    </Border.GestureRecognizers>
+
+                    <Border.Shadow>
+                        <Shadow Brush="#000000" Offset="0,6" Radius="15" Opacity="0.12"/>
+                    </Border.Shadow>
+
+                    <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+                        <Label Text="🚪" FontSize="30"/>
+                        <Label Text="Logout" FontAttributes="Bold" TextColor="#333"/>
+                    </VerticalStackLayout>
+                </Border>
+
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
